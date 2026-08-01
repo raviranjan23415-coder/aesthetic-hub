@@ -1,10 +1,92 @@
+
 <!DOCTYPE html>
 <html>
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Aesthetic Hub</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#111;
+color:white;
+text-align:center;
+}
+
+header{
+padding:30px;
+background:#1c1c1c;
+}
+
+h1{
+font-size:40px;
+}
+
+p{
+color:#ccc;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:30px;
+}
+
+.card{
+background:#222;
+border-radius:15px;
+padding:15px;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+button{
+background:#ff4d6d;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:8px;
+margin-top:10px;
+cursor:pointer;
+}
+</style>
+
 </head>
-<body style="background:#111;color:white;text-align:center;font-family:Arial;padding:50px;">
-<h1>Welcome to Aesthetic Hub 🌙</h1>
-<p>My Pinterest Wallpaper Website is Coming Soon.</p>
+
+<body>
+
+<header>
+<h1>🌙 Aesthetic Hub</h1>
+<p>Download Free HD Aesthetic Wallpapers</p>
+</header>
+
+<div class="gallery">
+
+<div class="card">
+<img src="https://picsum.photos/400/700?random=1">
+<h3>Nature Wallpaper</h3>
+<button>Download</button>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/700?random=2">
+<h3>Moon Wallpaper</h3>
+<button>Download</button>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/700?random=3">
+<h3>Anime Wallpaper</h3>
+<button>Download</button>
+</div>
+
+</div>
+
 </body>
 </html>
